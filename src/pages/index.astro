@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import WeatherDashboard from '../components/WeatherDashboard.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <div class="app">
+    <Header />
+    <main>
+      <WeatherDashboard />
+    </main>
+    <Footer />
+  </div>
+</Layout>
+
+<style>
+  .app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+  }
+</style>
